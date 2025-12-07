@@ -17,5 +17,4 @@ The database is normalized to handle the relationships between users, opportunit
 * **Scores:** Stores the AI-generated compatibility score (0-100) and rationale.
 
 ## Use Case Diagram
-![Use Case Diagram](https://raw.githubusercontent.com/bretterer/volunteer-finder/main/docs/use_case_diagram.png)
-*(Note: Upload the image from "System Requirements" source to your repo and link it here).*
+<img width="589" height="611" alt="use_case_diagram" src="https://github.com/user-attachments/assets/78d30969-3cc9-4bf6-98a7-ac2d4c1d9c0c" />
